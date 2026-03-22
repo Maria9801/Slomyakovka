@@ -1,0 +1,157 @@
+body{
+    margin: 0;
+    background-color: #DBD4C4;
+    background-image: url("../img/image9.svg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px 120px;
+    background-color: rgba(4, 4, 3, 0.58)
+}
+.logal{
+    width: 350px;
+}
+.nav{
+    display: flex;
+    gap: 30px;
+    font-size: 23px;
+}
+.nav a{
+    text-decoration: none;
+    color: white;
+}
+.logal2{
+    width: auto;
+    height: 30px;
+    display: block;
+}
+.hero_container, p{
+    color: white;
+    font-size: 20px;
+}
+.hero_container{
+    background-color: rgba(4, 4, 3, 0.58);
+    max-width: 765px;
+    height: 293px;
+    border-radius: 15px;
+    padding: 0 30px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.hero_container h2{
+    margin: 10px;
+}
+.hero{
+    height: 80vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+    padding-top: 170px;
+}
+.features{
+    padding: 60px 20px;
+}
+.features_title{
+    text-align: center;
+    font-size: 41px;
+    color: #594D3D;
+    font-weight: 600;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.features_grid{
+    max-width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    flex-wrap: wrap;
+}
+.card{
+    width: 556px;
+    background: #D9CEB4;
+    border-radius: 16px;
+    box-shadow: 0px 4px 24px -2px rgba(0,0,0,0.25);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+.card::after{
+    content:"";
+   
+    inset:0;
+
+    background-image:url("../img/Rectangle3.png");
+    opacity: 0.5;;
+
+    pointer-events:none;
+    border-radius:16px;
+}
+.card_media{
+    position: relative;
+    overflow: hidden;
+}
+.card_media img{
+    width: 100%;
+    display: block;
+}
+.card_label{
+    font-family: "Roboto Slab", serif;
+ 
+ 
+
+    position:absolute;
+
+    left:50%;
+    bottom:220px;
+
+    transform:translateX(-50%);
+
+    font-size:50px;
+
+    font-weight:900;
+
+    color:#7a4a12;
+
+    -webkit-text-stroke:4px black;
+
+    text-shadow: 5px black;
+}
+.card_text{
+  color: #31291D;
+    text-align: center;
+    font-size: 33px;
+    padding: 30px 25px;
+    margin: 0;
+    flex: 1;
+}
+.card_body{
+ display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 240px;
+}
+.card_text2{
+     color: black;
+    font-size: 25px;
+    text-align: center;
+    background: linear-gradient(
+        to right,
+        #e6d39f,
+        #d1b97a
+    );
+    padding: 18px 12px;
+    margin: 0;
+}
